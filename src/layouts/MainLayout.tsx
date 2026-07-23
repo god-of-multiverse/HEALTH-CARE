@@ -2,14 +2,14 @@ import { Outlet } from "react-router-dom";
 
 export default function MainLayout() {
   return (
-    <div className="min-h-screen bg-[#050816] text-white">
-      {/* Navbar will go here */}
+   <div className="min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)]">
+      {/* Navbar */}
 
       <main>
         <Outlet />
       </main>
 
-      {/* Footer will go here */}
+      {/* Footer */}
     </div>
   );
 }
