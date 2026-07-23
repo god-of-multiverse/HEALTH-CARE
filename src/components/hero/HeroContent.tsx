@@ -1,26 +1,39 @@
-import Button from "../ui/Button";
 import Container from "../common/Container";
+
+import HeroBadge from "./HeroBadge";
+import HeroButtons from "./HeroButtons";
+import HeroStats from "./HeroStats";
 
 export default function HeroContent() {
   return (
     <Container>
-      <div className="relative z-10 flex min-h-screen flex-col items-center justify-center text-center">
-        <p className="mb-4 text-cyan-400">
-          AI-Powered Healthcare Platform
-        </p>
+      <div
+        className="
+          flex
+          min-h-screen
+          flex-col
+          items-center
+          justify-center
+          text-center
+        "
+      >
+        <HeroBadge />
 
-        <h1 className="max-w-5xl text-6xl font-bold leading-tight">
-          The Future of Healthcare Begins Here
+        <h1 className="mt-8 max-w-5xl">
+          Your Intelligent
+          <br />
+          Healthcare Companion
         </h1>
 
-        <p className="mt-6 max-w-2xl text-gray-300">
-          Intelligent diagnostics, personalized insights, and
-          modern healthcare tools—all in one experience.
+        <p className="mt-8 max-w-3xl text-lg">
+          Experience AI-assisted symptom analysis, medicine
+          guidance, emergency support, and personalized health
+          insights—all within a secure, modern platform.
         </p>
 
-        <Button className="mt-10">
-          Explore Platform
-        </Button>
+        <HeroButtons />
+
+        <HeroStats />
       </div>
     </Container>
   );

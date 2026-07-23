@@ -6,7 +6,9 @@ export default function Hero() {
     <section className="relative min-h-screen overflow-hidden">
       <HeroBackground />
 
-      <HeroContent />
+      <div className="relative z-10">
+        <HeroContent />
+      </div>
     </section>
   );
 }
