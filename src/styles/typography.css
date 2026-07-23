@@ -1,0 +1,12 @@
+body{
+    font-family:Inter,sans-serif;
+}
+
+h1,h2,h3,h4{
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:700;
+}
+
+code{
+    font-family:"JetBrains Mono",monospace;
+}

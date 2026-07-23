@@ -1,0 +1,37 @@
+:root {
+
+  /* Backgrounds */
+
+  --bg-primary: #050816;
+  --bg-secondary: #0B1020;
+  --bg-card: rgba(255,255,255,0.06);
+
+  /* Brand */
+
+  --primary: #00E5FF;
+  --secondary: #7B61FF;
+  --accent: #3B82F6;
+
+  /* Text */
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #BFC7D5;
+  --text-muted: #7A879A;
+
+  /* Borders */
+
+  --border-color: rgba(255,255,255,.12);
+
+  /* Shadows */
+
+  --shadow-glow:
+      0 0 25px rgba(0,229,255,.18);
+
+  /* Radius */
+
+  --radius-sm:10px;
+  --radius-md:18px;
+  --radius-lg:28px;
+  --radius-xl:36px;
+
+}
