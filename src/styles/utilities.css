@@ -1,39 +1,22 @@
-.glass{
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
 
-background:rgba(255,255,255,.06);
+  border: 1px solid var(--glass-border);
 
-backdrop-filter:blur(24px);
+  box-shadow: var(--shadow-glow);
 
-border:1px solid rgba(255,255,255,.1);
-
-box-shadow:var(--shadow-glow);
-
+  border-radius: 24px;
 }
 
-.section{
+.text-gradient {
+  background: linear-gradient(
+    90deg,
+    #4fd1ff,
+    #7c3aed
+  );
 
-padding-inline:6%;
-
-}
-
-.container-custom{
-
-max-width:1400px;
-
-margin:auto;
-
-}
-
-.text-gradient{
-
-background:linear-gradient(
-90deg,
-var(--primary),
-var(--secondary)
-);
-
--webkit-background-clip:text;
-
--webkit-text-fill-color:transparent;
-
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }

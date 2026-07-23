@@ -1,37 +1,28 @@
 :root {
-
   /* Backgrounds */
-
-  --bg-primary: #050816;
-  --bg-secondary: #0B1020;
-  --bg-card: rgba(255,255,255,0.06);
-
-  /* Brand */
-
-  --primary: #00E5FF;
-  --secondary: #7B61FF;
-  --accent: #3B82F6;
+  --bg-primary: #040814;
+  --bg-secondary: #0b1220;
+  --bg-surface: rgba(255, 255, 255, 0.06);
 
   /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
 
-  --text-primary: #FFFFFF;
-  --text-secondary: #BFC7D5;
-  --text-muted: #7A879A;
+  /* Brand */
+  --primary: #4fd1ff;
+  --primary-dark: #1ea7d7;
+  --secondary: #7c3aed;
 
-  /* Borders */
+  /* Status */
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
 
-  --border-color: rgba(255,255,255,.12);
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.15);
 
   /* Shadows */
-
-  --shadow-glow:
-      0 0 25px rgba(0,229,255,.18);
-
-  /* Radius */
-
-  --radius-sm:10px;
-  --radius-md:18px;
-  --radius-lg:28px;
-  --radius-xl:36px;
-
+  --shadow-glow: 0 0 30px rgba(79, 209, 255, 0.2);
 }

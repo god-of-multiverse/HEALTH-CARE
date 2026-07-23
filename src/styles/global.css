@@ -1,7 +1,18 @@
-@import "tailwindcss";
-
 @import "./variables.css";
 @import "./typography.css";
 @import "./utilities.css";
 @import "./animations.css";
-@import "./scrollbar.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: Inter, sans-serif;
+}
