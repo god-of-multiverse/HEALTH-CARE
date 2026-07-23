@@ -1,25 +1,37 @@
 import { Sparkles } from "lucide-react";
+import { motion } from "framer-motion";
 
 export default function HeroBadge() {
   return (
-    <div
+    <motion.div
+      initial={{ opacity: 0, y: 25 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
       className="
+        glass
         inline-flex
         items-center
-        gap-2
+        gap-3
         rounded-full
-        border
-        border-cyan-400/30
-        bg-cyan-400/10
         px-5
-        py-2
+        py-3
       "
     >
-      <Sparkles size={18} />
+      <Sparkles
+        className="text-cyan-400"
+        size={18}
+      />
 
-      <span className="text-sm">
-        AI-Powered Healthcare Platform
+      <span className="font-medium">
+        AI Powered Healthcare
       </span>
-    </div>
+
+      <div className="flex items-center gap-2">
+        <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+        <span className="text-xs text-slate-300">
+          Live
+        </span>
+      </div>
+    </motion.div>
   );
 }
