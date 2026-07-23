@@ -26,9 +26,18 @@ export default function HeroStats() {
 
         return (
           <div
-            key={item.title}
-            className="glass rounded-2xl p-6 text-center"
-          >
+  key={item.title}
+  className="
+    glass
+    rounded-3xl
+    p-8
+    text-center
+    transition-all
+    duration-300
+    hover:-translate-y-2
+    hover:shadow-2xl
+  "
+>
             <Icon className="mx-auto mb-4 h-8 w-8 text-cyan-400" />
 
             <h3 className="text-lg font-semibold">

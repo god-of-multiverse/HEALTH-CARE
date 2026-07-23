@@ -19,10 +19,10 @@ export default function Navbar() {
     >
       <Container>
         <nav
-          className={`mt-4 flex h-16 items-center justify-between rounded-2xl border transition-all duration-300 ${
-            isScrolled
-              ? "bg-white/10 backdrop-blur-xl border-white/20 shadow-lg"
-              : "bg-transparent border-transparent"
+          className={`mt-5 flex h-20 items-center justify-between rounded-3xl border px-8 transition-all duration-500 ${
+           isScrolled
+  ? "border-white/20 bg-white/10 backdrop-blur-2xl shadow-2xl"
+  : "border-white/10 bg-white/5 backdrop-blur-md shadow-lg"
           } px-6`}
         >
           <NavLogo />

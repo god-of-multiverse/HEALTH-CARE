@@ -1,28 +1,56 @@
 :root {
-  /* Backgrounds */
-  --bg-primary: #040814;
-  --bg-secondary: #0b1220;
-  --bg-surface: rgba(255, 255, 255, 0.06);
+  /* ===========================
+      PRIMARY COLORS
+  ============================ */
 
-  /* Text */
-  --text-primary: #f8fafc;
+  --primary: #22d3ee;
+  --primary-light: #67e8f9;
+  --primary-dark: #0891b2;
+
+  /* ===========================
+      BACKGROUNDS
+  ============================ */
+
+  --bg-primary: #030712;
+  --bg-secondary: #0f172a;
+  --bg-card: rgba(255,255,255,0.06);
+
+  /* ===========================
+      TEXT
+  ============================ */
+
+  --text-primary: #ffffff;
   --text-secondary: #cbd5e1;
   --text-muted: #94a3b8;
 
-  /* Brand */
-  --primary: #4fd1ff;
-  --primary-dark: #1ea7d7;
-  --secondary: #7c3aed;
+  /* ===========================
+      GLASS
+  ============================ */
 
-  /* Status */
-  --success: #22c55e;
-  --warning: #f59e0b;
-  --danger: #ef4444;
+  --glass-bg: rgba(255,255,255,0.08);
+  --glass-border: rgba(255,255,255,0.12);
 
-  /* Glass */
-  --glass-bg: rgba(255, 255, 255, 0.08);
-  --glass-border: rgba(255, 255, 255, 0.15);
+  /* ===========================
+      SHADOWS
+  ============================ */
 
-  /* Shadows */
-  --shadow-glow: 0 0 30px rgba(79, 209, 255, 0.2);
+  --shadow-glow:
+    0 0 60px rgba(34,211,238,.18);
+
+  --shadow-card:
+    0 20px 60px rgba(0,0,0,.35);
+
+  /* ===========================
+      RADIUS
+  ============================ */
+
+  --radius-sm:12px;
+  --radius-md:20px;
+  --radius-lg:28px;
+
+  /* ===========================
+      TRANSITIONS
+  ============================ */
+
+  --transition:300ms ease;
 }

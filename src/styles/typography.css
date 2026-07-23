@@ -1,15 +1,87 @@
-h1 {
-  font-size: clamp(3rem, 6vw, 5.5rem);
-  font-weight: 800;
-  line-height: 1.1;
+/* =========================================
+   GOOGLE FONT
+========================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-primary);
 }
 
-h2 {
-  font-size: clamp(2.25rem, 5vw, 4rem);
-  font-weight: 700;
+/* =========================================
+   HEADINGS
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: white;
 }
+
+/* =========================================
+   HERO TITLE
+========================================= */
+
+h1 {
+  font-size: clamp(3rem, 8vw, 6rem);
+  max-width: 14ch;
+  margin-inline: auto;
+}
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+/* =========================================
+   CARD TITLE
+========================================= */
+
+h3 {
+  font-size: 1.4rem;
+}
+
+/* =========================================
+   PARAGRAPHS
+========================================= */
 
 p {
   color: var(--text-secondary);
-  line-height: 1.8;
+  line-height: 1.9;
+  max-width: 65ch;
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================================
+   SELECTION
+========================================= */
+
+::selection {
+  background: var(--primary);
+  color: black;
 }

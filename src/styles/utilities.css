@@ -1,22 +1,94 @@
+/* =========================================
+   GLASS COMPONENT
+========================================= */
+
 .glass {
   background: var(--glass-bg);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
 
   border: 1px solid var(--glass-border);
 
-  box-shadow: var(--shadow-glow);
+  box-shadow:
+    var(--shadow-card),
+    inset 0 1px 0 rgba(255,255,255,.08);
 
-  border-radius: 24px;
+  border-radius: var(--radius-md);
+
+  transition: all var(--transition);
 }
 
-.text-gradient {
+.glass:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(34,211,238,.35);
+
+  box-shadow:
+    var(--shadow-card),
+    var(--shadow-glow);
+}
+
+/* =========================================
+   SECTION CONTAINER
+========================================= */
+
+.section {
+  width: 100%;
+  padding: 120px 0;
+}
+
+/* =========================================
+   MAX CONTENT WIDTH
+========================================= */
+
+.content-width {
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+/* =========================================
+   GLOW
+========================================= */
+
+.glow {
+  box-shadow: var(--shadow-glow);
+}
+
+/* =========================================
+   GRADIENT TEXT
+========================================= */
+
+.gradient-text {
   background: linear-gradient(
     90deg,
-    #4fd1ff,
-    #7c3aed
+    #ffffff,
+    #8be9ff,
+    #22d3ee
   );
 
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  color: transparent;
+}
+
+/* =========================================
+   HIDE SCROLLBAR
+========================================= */
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* =========================================
+   SMOOTH IMAGE
+========================================= */
+
+img {
+  display: block;
+  max-width: 100%;
 }
